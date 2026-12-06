@@ -33,7 +33,7 @@ pnpm tauri build
 cd desktop
 pnpm test
 pnpm build
-node --test ../scripts/native-smoke-exit.test.mjs ../scripts/candidate-evidence.test.mjs
+node --test ../scripts/native-smoke-exit.test.mjs ../scripts/candidate-evidence.test.mjs ../scripts/no-machine-paths.test.mjs
 cd src-tauri
 cargo fmt --check
 cargo clippy --locked --all-targets -- -D warnings

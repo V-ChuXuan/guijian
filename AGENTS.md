@@ -53,8 +53,7 @@ material product decisions. Preserve unrelated edits and existing error handling
 
 ## Frontend Consistency
 
-- Before UI work, read `DESIGN.md` at the workspace root
-  (`E:/Git_Code/pardo_item/DESIGN.md`). Follow the project's existing design system
+- Before UI work, read `docs/DESIGN.md` in this repository. Follow the project's existing design system
   and more specific UI rules first.
 - Reuse existing components, design tokens, and approved dependencies. Prefer
   mature libraries over custom implementations of complex behavior.
