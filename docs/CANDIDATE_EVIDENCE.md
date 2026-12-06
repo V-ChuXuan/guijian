@@ -28,7 +28,7 @@ node scripts/candidate-evidence.mjs --installer "desktop/src-tauri/target/releas
 
 正常例：核心检查通过、安装专项`not_run`，候选保留这一缺口。基础例：干净checkout记录HEAD与文件摘要；本地dirty额外反映变化。错误例：仅把安装包存在视为所有检查通过。
 
-`node --test scripts/candidate-evidence.test.mjs` 核对精确包/记录摘要、clean与dirty/删除/未跟踪指纹、缺输入和无覆盖；`scripts/native-smoke-exit.test.mjs`另验证原生退出判定。禁止把手写passed当作工具完成了测试；正确做法是执行检查、记录真实结果，再以同一源码和包生成证据。
+`node --test scripts/candidate-evidence.test.mjs` 核对精确包/记录摘要、clean与dirty/删除/未跟踪指纹、缺输入和无覆盖；`scripts/native-smoke-exit.test.mjs`另验证原生退出判定；`scripts/no-machine-paths.test.mjs`拒绝把某台电脑上的绝对路径写进仓库。禁止把手写passed当作工具完成了测试；正确做法是执行检查、记录真实结果，再以同一源码和包生成证据。
 
 ## CI 留档
 

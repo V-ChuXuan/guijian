@@ -35,7 +35,7 @@ jobs:
 
       - name: Test Node scripts
         id: node_tests
-        run: node --test ../scripts/native-smoke-exit.test.mjs ../scripts/candidate-evidence.test.mjs
+        run: node --test ../scripts/native-smoke-exit.test.mjs ../scripts/candidate-evidence.test.mjs ../scripts/no-machine-paths.test.mjs
 
       - name: Install pnpm
         run: npm install --global pnpm@12.8.1
@@ -92,7 +92,7 @@ jobs:
             }
           }
           $checks = @(
-            @{ name = 'node_tests'; status = (Check-Status $env:NODE_TESTS_OUTCOME); command = 'node --test ../scripts/native-smoke-exit.test.mjs ../scripts/candidate-evidence.test.mjs' }
+            @{ name = 'node_tests'; status = (Check-Status $env:NODE_TESTS_OUTCOME); command = 'node --test ../scripts/native-smoke-exit.test.mjs ../scripts/candidate-evidence.test.mjs ../scripts/no-machine-paths.test.mjs' }
             @{ name = 'frontend_tests'; status = (Check-Status $env:FRONTEND_TESTS_OUTCOME); command = 'pnpm test' }
             @{ name = 'frontend_build'; status = (Check-Status $env:FRONTEND_BUILD_OUTCOME); command = 'pnpm build' }
             @{ name = 'rust_fmt'; status = (Check-Status $env:RUST_FMT_OUTCOME); command = 'cargo fmt --check' }
